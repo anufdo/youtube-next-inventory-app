@@ -2,6 +2,10 @@
   "name": "youtube-next-inventory-app",
   "version": "0.1.0",
   "private": true,
+  "description": "A Next.js application for managing YouTube inventory",
+  "keywords": ["YouTube", "inventory", "management", "Next.js"],
+  "author": "Anuradha Fernando",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
